@@ -1,6 +1,7 @@
 # AllwayCloud-Client
-* client to manage your files in AllwayCloud
-* rename, delete, upload, download, share files folders
+client to manage your files in AllwayCloud
+* Rename, delete, upload, download, share files folders
+* Drag and Drop from Windows Explorer to Upload Files
 * Remotely send files to your account in:
 * * Dropbox
 * * pCloud
