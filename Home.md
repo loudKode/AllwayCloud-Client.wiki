@@ -7,8 +7,10 @@ client to manage your files in AllwayCloud
 * * pCloud
 * Integrate your account with 40+ cloud services
 
-`Download:`
+`github.com Download:`
 [https://github.com/loudKode/AllwayCloud-Client/releases](https://github.com/loudKode/AllwayCloud-Client/releases)<br>
+`download.cnet.com Download:`
+[https://download.cnet.com/AllwayCloud-Client/3000-18500_4-78230676.html](https://download.cnet.com/AllwayCloud-Client/3000-18500_4-78230676.html)<br>
 `Help:`
 [https://github.com/loudKode/AllwayCloud-Client/wiki](https://github.com/loudKode/AllwayCloud-Client/wiki)<br>
 
